@@ -18,6 +18,9 @@ workbench_class	S_DEVELOP	ACTVT	01|02	Create/change classes & interfaces (/sap-s
 workbench_class	S_DEVELOP	OBJTYPE	CLAS	
 workbench_ddic	S_DEVELOP	ACTVT	01|02	Create/change DDIC objects (/sap-se11)
 workbench_ddic	S_DEVELOP	OBJTYPE	TABL	
+ddic_lifecycle	S_DEVELOP	ACTVT	01|02|06|07	Full DDIC lifecycle - create/change/delete/activate dictionary objects (the m365 dictionary lane wrapping /sap-se11 + /sap-activate-object; display needs only rfc_execute + table_display)
+ddic_lifecycle	S_DEVELOP	OBJTYPE	DOMA|DTEL|TABL|VIEW|TTYP|TYPE|SHLP|ENQU	Dictionary object types the lifecycle tools touch - domains, data elements, tables/structures, views, table types, type groups, search helps, lock objects (SE11 family)
+ddic_lifecycle	S_TCODE	TCD	SE11	SE11 Dictionary maintenance transaction - the GUI legs of the dictionary lane drive it
 package_maintain	S_DEVELOP	ACTVT	01|02	Create/change packages (/sap-se21, /sap-change-package)
 package_maintain	S_DEVELOP	OBJTYPE	DEVC	
 transport_manage	S_TRANSPRT	ACTVT	01|02	Create/change transport requests (/sap-transport-request, /sap-se01)
